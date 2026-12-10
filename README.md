@@ -35,6 +35,3 @@
 - Autoriser Node.js dans le pare-feu Windows uniquement sur un réseau privé de confiance.
 - Ne pas exposer cette application pédagogique sur Internet : aucune authentification n'est configurée.
 
-## Important
-Les identifiants MySQL sont dans `backend-laravel/.env`. Adapte-les si nécessaire.
-Le script ne supprime aucun projet existant : il crée un nouveau dossier `ISMAGI-Gestion-Commerciale`.
